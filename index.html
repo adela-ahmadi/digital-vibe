@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DigiVibe — AI-Powered Digital Marketing Agency</title>
+    <meta
+      name="description"
+      content="DigiVibe: AI-native performance marketing, predictive analytics and creative automation for brands ready to scale." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet" />
+
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/css/bootstrap.min.css"
+      rel="stylesheet" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      rel="stylesheet" />
+
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- NAVBAR                          -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top dv-navbar">
+      <div class="container">
+        <a class="navbar-brand dv-logo" href="#home"
+          >DigiVibe<span class="dv-logo-dot">.</span></a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navContent"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navContent">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link dv-nav-link" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link dv-nav-link" href="#services">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link dv-nav-link" href="#case-studies"
+                >Case Studies</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link dv-nav-link" href="#pricing">Pricing</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link dv-nav-link" href="#contact">Contact</a>
+            </li>
+            <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+              <a href="#pricing" class="btn dv-btn-cta">Get Started</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION WITH CSS PARALLAX -->
+    <header id="home" class="dv-hero dv-hero-parallax">
+      <!-- Dark overlay for text readability -->
+      <div class="dv-hero-overlay"></div>
+      <div class="dv-hero-glow" aria-hidden="true"></div>
+
+      <div class="container position-relative" style="z-index: 2">
+        <div class="row align-items-center gy-5">
+          <div class="col-12 col-lg-6">
+            <p class="dv-eyebrow">
+              <i class="fa-solid fa-microchip me-2"></i>AI-Native Growth
+              Marketing
+            </p>
+            <h1 class="dv-hero-title">
+              Scale Your Brand with
+              <span class="dv-text-gradient">AI-Driven</span> Marketing
+            </h1>
+            <p class="dv-hero-sub">
+              DigiVibe fuses machine learning with performance marketing to find
+              your highest-value customers faster, spend smarter, and compound
+              growth every month.
+            </p>
+            <div class="d-flex flex-column flex-sm-row gap-3 mt-4">
+              <a href="#services" class="btn dv-btn-primary btn-lg"
+                >Explore Services</a
+              >
+              <a href="#case-studies" class="btn dv-btn-outline btn-lg"
+                ><i class="fa-solid fa-play me-2"></i>Watch Demo</a
+              >
+            </div>
+            <div class="d-flex align-items-center gap-4 mt-5 dv-hero-trust">
+              <div>
+                <span class="dv-hero-trust-num">500+</span><br />Brands Scaled
+              </div>
+              <div class="dv-vline"></div>
+              <div>
+                <span class="dv-hero-trust-num">99%</span><br />Client Success
+                Rate
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-6">
+            <div class="dv-hero-visual">
+              <svg
+                viewBox="0 0 560 520"
+                class="dv-network-svg"
+                role="img"
+                aria-label="Animated network illustration representing AI-driven marketing data">
+                <defs>
+                  <linearGradient
+                    id="lineGrad"
+                    x1="0%"
+                    y1="0%"
+                    x2="100%"
+                    y2="100%">
+                    <stop offset="0%" stop-color="#6C5CE7" />
+                    <stop offset="100%" stop-color="#00CEC9" />
+                  </linearGradient>
+                  <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#00CEC9" stop-opacity="0.9" />
+                    <stop offset="100%" stop-color="#00CEC9" stop-opacity="0" />
+                  </radialGradient>
+                  <radialGradient id="glowPurple" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#6C5CE7" stop-opacity="0.9" />
+                    <stop offset="100%" stop-color="#6C5CE7" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+
+                <circle
+                  cx="280"
+                  cy="260"
+                  r="210"
+                  fill="none"
+                  stroke="#6C5CE7"
+                  stroke-opacity="0.15" />
+                <circle
+                  cx="280"
+                  cy="260"
+                  r="150"
+                  fill="none"
+                  stroke="#00CEC9"
+                  stroke-opacity="0.15" />
+
+                <g stroke="url(#lineGrad)" stroke-width="1.4" opacity="0.7">
+                  <line
+                    x1="280"
+                    y1="260"
+                    x2="140"
+                    y2="150"
+                    class="dv-pulse-line" />
+                  <line
+                    x1="280"
+                    y1="260"
+                    x2="420"
+                    y2="140"
+                    class="dv-pulse-line"
+                    style="animation-delay: 0.4s" />
+                  <line
+                    x1="280"
+                    y1="260"
+                    x2="440"
+                    y2="320"
+                    class="dv-pulse-line"
+                    style="animation-delay: 0.8s" />
+                  <line
+                    x1="280"
+                    y1="260"
+                    x2="180"
+                    y2="400"
+                    class="dv-pulse-line"
+                    style="animation-delay: 1.2s" />
+                  <line
+                    x1="280"
+                    y1="260"
+                    x2="100"
+                    y2="300"
+                    class="dv-pulse-line"
+                    style="animation-delay: 1.6s" />
+                  <line
+                    x1="140"
+                    y1="150"
+                    x2="420"
+                    y2="140"
+                    class="dv-pulse-line"
+                    style="animation-delay: 2s" />
+                  <line
+                    x1="440"
+                    y1="320"
+                    x2="180"
+                    y2="400"
+                    class="dv-pulse-line"
+                    style="animation-delay: 0.6s" />
+                </g>
+
+                <circle cx="280" cy="260" r="70" fill="url(#glowPurple)" />
+                <circle cx="140" cy="150" r="45" fill="url(#glowCyan)" />
+                <circle cx="440" cy="320" r="45" fill="url(#glowCyan)" />
+
+                <circle
+                  cx="280"
+                  cy="260"
+                  r="22"
+                  fill="#0B0F19"
+                  stroke="#6C5CE7"
+                  stroke-width="2"
+                  class="dv-node-core" />
+                <circle cx="280" cy="260" r="10" fill="#6C5CE7" />
+                <circle cx="140" cy="150" r="8" fill="#00CEC9" />
+                <circle cx="440" cy="320" r="8" fill="#00CEC9" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- SERVICES                        -->
+
+    <section id="services" class="dv-section">
+      <div class="container">
+        <div class="text-center dv-section-head">
+          <p class="dv-eyebrow justify-content-center d-flex">What We Do</p>
+          <h2 class="dv-section-title">Full-Stack AI Marketing Services</h2>
+          <p class="dv-section-sub">
+            Six connected disciplines, one intelligent growth engine.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card dv-service-card h-100">
+              <div class="card-body">
+                <div class="dv-icon-badge">
+                  <i class="fa-solid fa-magnifying-glass-chart"></i>
+                </div>
+                <h3 class="dv-card-title">SEO Automation</h3>
+                <p class="dv-card-text">
+                  AI crawls, ranks, and rewrites your content in real time to
+                  keep you ahead of algorithm shifts.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card dv-service-card h-100">
+              <div class="card-body">
+                <div class="dv-icon-badge">
+                  <i class="fa-solid fa-pen-nib"></i>
+                </div>
+                <h3 class="dv-card-title">AI Copywriting</h3>
+                <p class="dv-card-text">
+                  On-brand copy generated and A/B tested at scale, from landing
+                  pages to lifecycle emails.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card dv-service-card h-100">
+              <div class="card-body">
+                <div class="dv-icon-badge">
+                  <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <h3 class="dv-card-title">Predictive Analytics</h3>
+                <p class="dv-card-text">
+                  Forecast churn, LTV, and demand spikes weeks ahead with models
+                  trained on your data.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card dv-service-card h-100">
+              <div class="card-body">
+                <div class="dv-icon-badge">
+                  <i class="fa-solid fa-hashtag"></i>
+                </div>
+                <h3 class="dv-card-title">Social Growth</h3>
+                <p class="dv-card-text">
+                  Algorithm-aware scheduling and community automation that
+                  compounds organic reach.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card dv-service-card h-100">
+              <div class="card-body">
+                <div class="dv-icon-badge">
+                  <i class="fa-solid fa-bullseye"></i>
+                </div>
+                <h3 class="dv-card-title">Smart Ads</h3>
+                <p class="dv-card-text">
+                  Bidding, targeting, and creative rotation optimized hourly
+                  across every paid channel.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card dv-service-card h-100">
+              <div class="card-body">
+                <div class="dv-icon-badge">
+                  <i class="fa-solid fa-arrow-trend-up"></i>
+                </div>
+                <h3 class="dv-card-title">Conversion CRO</h3>
+                <p class="dv-card-text">
+                  Continuous funnel testing powered by behavioral models that
+                  find friction before it costs revenue.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASE STUDIES — CSS PARALLAX     -->
+
+    <section id="case-studies" class="dv-parallax">
+      <div class="container">
+        <div class="text-center dv-section-head">
+          <p class="dv-eyebrow justify-content-center d-flex text-white">
+            Proven Results
+          </p>
+          <h2 class="dv-section-title text-white">Case Studies</h2>
+          <p class="dv-section-sub text-white-50">
+            Real brands, real lift, powered by the same AI stack you'll use.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="dv-case-card dv-reveal">
+              <span class="dv-case-tag">E-Commerce</span>
+              <h3 class="dv-card-title">Lumora Skincare</h3>
+              <p class="dv-card-text">
+                Predictive audience models cut acquisition cost while scaling
+                spend 3x.
+              </p>
+              <div class="dv-case-stat">+214% <span>ROAS</span></div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="dv-case-card dv-reveal" style="animation-delay: 0.15s">
+              <span class="dv-case-tag">SaaS</span>
+              <h3 class="dv-card-title">Northline Analytics</h3>
+              <p class="dv-card-text">
+                AI copy testing across lifecycle emails lifted trial-to-paid
+                conversion.
+              </p>
+              <div class="dv-case-stat">+68% <span>Conversions</span></div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="dv-case-card dv-reveal" style="animation-delay: 0.3s">
+              <span class="dv-case-tag">D2C Fashion</span>
+              <h3 class="dv-card-title">Halcyon Studio</h3>
+              <p class="dv-card-text">
+                Smart Ads reallocated budget hourly, reducing wasted ad spend
+                dramatically.
+              </p>
+              <div class="dv-case-stat">-42% <span>CPA</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING                         -->
+
+    <section id="pricing" class="dv-section dv-section-alt">
+      <div class="container">
+        <div class="text-center dv-section-head">
+          <p class="dv-eyebrow justify-content-center d-flex">Plans</p>
+          <h2 class="dv-section-title">Simple, Transparent Pricing</h2>
+          <p class="dv-section-sub">
+            Pick a plan that matches where your brand is today. Upgrade any
+            time.
+          </p>
+        </div>
+
+        <div class="row g-4 justify-content-center align-items-center">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card dv-price-card h-100">
+              <div class="card-body d-flex flex-column">
+                <h3 class="dv-card-title">Starter</h3>
+                <p class="dv-card-text">
+                  For early-stage brands testing AI-driven channels.
+                </p>
+                <div class="dv-price">
+                  <span class="dv-price-currency">$</span
+                  ><span class="dv-price-amount">499</span
+                  ><span class="dv-price-period">/mo</span>
+                </div>
+                <ul class="dv-feature-list flex-grow-1">
+                  <li><i class="fa-solid fa-check"></i>1 Marketing Channel</li>
+                  <li><i class="fa-solid fa-check"></i>AI Copywriting Suite</li>
+                  <li>
+                    <i class="fa-solid fa-check"></i>Monthly Performance Report
+                  </li>
+                  <li><i class="fa-solid fa-check"></i>Email Support</li>
+                </ul>
+                <a href="#contact" class="btn dv-btn-outline w-100"
+                  >Choose Plan</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card dv-price-card dv-price-popular h-100">
+              <span class="dv-popular-badge">Most Popular</span>
+              <div class="card-body d-flex flex-column">
+                <h3 class="dv-card-title">Professional</h3>
+                <p class="dv-card-text">
+                  For growing teams ready to scale paid + organic together.
+                </p>
+                <div class="dv-price">
+                  <span class="dv-price-currency">$</span
+                  ><span class="dv-price-amount">999</span
+                  ><span class="dv-price-period">/mo</span>
+                </div>
+                <ul class="dv-feature-list flex-grow-1">
+                  <li><i class="fa-solid fa-check"></i>4 Marketing Channels</li>
+                  <li>
+                    <i class="fa-solid fa-check"></i>Predictive Analytics
+                    Dashboard
+                  </li>
+                  <li><i class="fa-solid fa-check"></i>Smart Ads Management</li>
+                  <li>
+                    <i class="fa-solid fa-check"></i>Weekly Strategy Calls
+                  </li>
+                  <li><i class="fa-solid fa-check"></i>Priority Support</li>
+                </ul>
+                <a href="#contact" class="btn dv-btn-primary w-100"
+                  >Choose Plan</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card dv-price-card h-100">
+              <div class="card-body d-flex flex-column">
+                <h3 class="dv-card-title">Enterprise</h3>
+                <p class="dv-card-text">
+                  For established brands running AI marketing at full scale.
+                </p>
+                <div class="dv-price">
+                  <span class="dv-price-currency">$</span
+                  ><span class="dv-price-amount">2499</span
+                  ><span class="dv-price-period">/mo</span>
+                </div>
+                <ul class="dv-feature-list flex-grow-1">
+                  <li><i class="fa-solid fa-check"></i>Unlimited Channels</li>
+                  <li>
+                    <i class="fa-solid fa-check"></i>Custom AI Model Training
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-check"></i>Dedicated Growth Team
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-check"></i>24/7 Priority Support
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-check"></i>Quarterly Business Reviews
+                  </li>
+                </ul>
+                <a href="#contact" class="btn dv-btn-outline w-100"
+                  >Choose Plan</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COUNTER STATS                   -->
+
+    <section class="dv-stats-bar">
+      <div class="container">
+        <div class="row text-center gy-4">
+          <div class="col-6 col-lg-3">
+            <div class="dv-counter dv-reveal">500+</div>
+            <p class="dv-counter-label">Clients Served</p>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="dv-counter dv-reveal" style="animation-delay: 0.1s">
+              99%
+            </div>
+            <p class="dv-counter-label">Success Rate</p>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="dv-counter dv-reveal" style="animation-delay: 0.2s">
+              $12M+
+            </div>
+            <p class="dv-counter-label">Ad Spend Managed</p>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="dv-counter dv-reveal" style="animation-delay: 0.3s">
+              45+
+            </div>
+            <p class="dv-counter-label">Proprietary AI Tools</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT                         -->
+
+    <section id="contact" class="dv-section">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-12 col-lg-5">
+            <p class="dv-eyebrow">Get In Touch</p>
+            <h2 class="dv-section-title mb-4">
+              Let's Build Your Growth Engine
+            </h2>
+            <p class="dv-section-sub mb-4">
+              Tell us about your brand and we'll map out where AI can create the
+              fastest lift in performance.
+            </p>
+
+            <div class="dv-contact-item">
+              <div class="dv-contact-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <span class="dv-contact-label">Email</span>
+                <p class="mb-0">hello@digivibe.ai</p>
+              </div>
+            </div>
+            <div class="dv-contact-item">
+              <div class="dv-contact-icon">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <span class="dv-contact-label">Phone</span>
+                <p class="mb-0">+1 (555) 018-2947</p>
+              </div>
+            </div>
+            <div class="dv-contact-item">
+              <div class="dv-contact-icon">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <span class="dv-contact-label">Address</span>
+                <p class="mb-0">120 Innovation Ave, Suite 400, Austin, TX</p>
+              </div>
+            </div>
+
+            <div class="d-flex gap-3 mt-4">
+              <a href="#" class="dv-social-icon" aria-label="LinkedIn"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a href="#" class="dv-social-icon" aria-label="X"
+                ><i class="fa-brands fa-x-twitter"></i
+              ></a>
+              <a href="#" class="dv-social-icon" aria-label="Instagram"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" class="dv-social-icon" aria-label="YouTube"
+                ><i class="fa-brands fa-youtube"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-7">
+            <form class="dv-form" action="#" method="post">
+              <div class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label for="fullName" class="form-label dv-form-label"
+                    >Full Name</label
+                  >
+                  <input
+                    type="text"
+                    class="form-control dv-form-control"
+                    id="fullName"
+                    name="fullName"
+                    placeholder="Jane Cooper"
+                    required />
+                </div>
+                <div class="col-12 col-md-6">
+                  <label for="email" class="form-label dv-form-label"
+                    >Email Address</label
+                  >
+                  <input
+                    type="email"
+                    class="form-control dv-form-control"
+                    id="email"
+                    name="email"
+                    placeholder="jane@company.com"
+                    required />
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label dv-form-label"
+                    >Message</label
+                  >
+                  <textarea
+                    class="form-control dv-form-control"
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Tell us about your goals..."
+                    required></textarea>
+                </div>
+                <div class="col-12">
+                  <button
+                    type="submit"
+                    class="btn dv-btn-primary btn-lg w-100 w-md-auto">
+                    Send Message <i class="fa-solid fa-arrow-right ms-2"></i>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER                          -->
+
+    <footer class="dv-footer">
+      <div class="container">
+        <div class="row gy-4 pb-4">
+          <div class="col-12 col-lg-4">
+            <a class="dv-logo" href="#home"
+              >DigiVibe<span class="dv-logo-dot">.</span></a
+            >
+            <p class="dv-footer-text mt-3">
+              AI-powered digital marketing for brands that refuse to plateau.
+            </p>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h4 class="dv-footer-heading">Company</h4>
+            <a href="#home" class="dv-footer-link d-block mb-2">Home</a>
+            <a href="#services" class="dv-footer-link d-block mb-2">Services</a>
+            <a href="#case-studies" class="dv-footer-link d-block mb-2"
+              >Case Studies</a
+            >
+          </div>
+          <div class="col-6 col-lg-2">
+            <h4 class="dv-footer-heading">Resources</h4>
+            <a href="#pricing" class="dv-footer-link d-block mb-2">Pricing</a>
+            <a href="#contact" class="dv-footer-link d-block mb-2">Contact</a>
+            <a href="#" class="dv-footer-link d-block mb-2">Blog</a>
+          </div>
+          <div class="col-12 col-lg-4">
+            <h4 class="dv-footer-heading">Newsletter</h4>
+            <p class="dv-footer-text">
+              Monthly AI marketing insights, no spam.
+            </p>
+          </div>
+        </div>
+        <div class="dv-footer-divider"></div>
+        <div
+          class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 pt-4">
+          <p class="mb-0 dv-footer-text">
+            &copy; 2026 DigiVibe. All rights reserved.
+          </p>
+          <div class="d-flex gap-4">
+            <a href="#" class="dv-footer-link">Privacy Policy</a>
+            <a href="#" class="dv-footer-link">Terms of Service</a>
+            <a href="#" class="dv-footer-link">Cookie Policy</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

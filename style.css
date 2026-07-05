@@ -1,0 +1,664 @@
+/* ==========================================================================
+   DigiVibe — Pure CSS Stylesheet (no JS animation dependencies)
+   Palette: Deep Obsidian / Tech Charcoal / Electric Purple / Neon Cyan
+   ========================================================================== */
+
+:root {
+  --obsidian: #0b0f19;
+  --charcoal: #131a26;
+  --purple: #6c5ce7;
+  --purple-soft: #8b7cf0;
+  --cyan: #00cec9;
+  --text-main: #e7e9f3;
+  --text-muted: #a0aec0;
+  --border-soft: rgba(255, 255, 255, 0.08);
+
+  --gradient-brand: linear-gradient(135deg, var(--purple) 0%, var(--cyan) 100%);
+  --gradient-text: linear-gradient(
+    90deg,
+    var(--purple-soft) 0%,
+    var(--cyan) 100%
+  );
+
+  --font-display: "Poppins", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--obsidian);
+  color: var(--text-main);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+.navbar-brand {
+  font-family: var(--font-display);
+}
+
+a {
+  text-decoration: none;
+}
+
+::selection {
+  background: var(--purple);
+  color: #fff;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+}
+
+.dv-text-gradient {
+  background: var(--gradient-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ==========================================================================
+   Navbar — Glassmorphism
+   ========================================================================== */
+
+.dv-navbar {
+  background-color: rgba(11, 15, 25, 0.55);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-soft);
+  padding-top: 0.85rem;
+  padding-bottom: 0.85rem;
+}
+
+.dv-logo {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: var(--text-main) !important;
+  letter-spacing: -0.02em;
+}
+
+.dv-logo-dot {
+  color: var(--cyan);
+}
+
+.dv-nav-link {
+  color: var(--text-muted) !important;
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding: 0.5rem 0.9rem !important;
+  transition: color 0.2s ease;
+}
+
+.dv-nav-link:hover {
+  color: var(--text-main) !important;
+}
+
+.dv-btn-cta {
+  background: var(--gradient-brand);
+  color: #fff !important;
+  font-weight: 600;
+  padding: 0.55rem 1.4rem;
+  border-radius: 50px;
+  font-size: 0.92rem;
+  border: none;
+  box-shadow: 0 0 0 rgba(108, 92, 231, 0);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.dv-btn-cta:hover {
+  transform: scale(1.06);
+  box-shadow: 0 10px 25px rgba(108, 92, 231, 0.45);
+  color: #fff;
+}
+
+/* ==========================================================================
+   Buttons (shared)
+   ========================================================================== */
+
+.dv-btn-primary {
+  background: var(--gradient-brand);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 0.75rem 1.75rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.dv-btn-primary:hover {
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(108, 92, 231, 0.4);
+}
+
+.dv-btn-outline {
+  background: transparent;
+  border: 1.5px solid var(--cyan);
+  color: var(--text-main);
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 0.75rem 1.75rem;
+  transition: all 0.25s ease;
+}
+
+.dv-btn-outline:hover {
+  background: var(--cyan);
+  color: var(--obsidian);
+  transform: translateY(-3px);
+}
+
+/* ==========================================================================
+   Hero
+   ========================================================================== */
+
+.dv-parallax {
+  position: relative;
+  padding: 7rem 0;
+  background-image: linear-gradient(
+      rgba(11, 15, 25, 0.85),
+      rgba(11, 15, 25, 0.85)
+    ),
+    url("image/dark-bg.jpg");
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+}
+
+/* .dv-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  background: linear-gradient(
+    180deg,
+    rgba(11, 15, 25, 0.75) 0%,
+    rgba(11, 15, 25, 0.9) 100%
+  );
+  z-index: 1;
+} */
+
+/* .dv-hero-visual {
+  position: relative;
+  z-index: 2;
+} */
+
+@keyframes nodePulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+}
+
+.dv-node-core {
+  transform-origin: center;
+  animation: nodePulse 3s infinite ease-in-out;
+}
+
+.dv-hero {
+  position: relative;
+  padding: 9rem 0 6rem;
+  background: radial-gradient(
+      ellipse at top left,
+      rgba(108, 92, 231, 0.16),
+      transparent 55%
+    ),
+    radial-gradient(
+      ellipse at bottom right,
+      rgba(0, 206, 201, 0.12),
+      transparent 55%
+    ),
+    var(--obsidian);
+  overflow: hidden;
+}
+
+.dv-hero-glow {
+  position: absolute;
+  top: -200px;
+  right: -150px;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(
+    circle,
+    rgba(108, 92, 231, 0.25),
+    transparent 70%
+  );
+  filter: blur(40px);
+  pointer-events: none;
+}
+
+.dv-eyebrow {
+  color: var(--cyan);
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  align-items: center;
+}
+
+.dv-hero-title {
+  font-size: clamp(2.2rem, 4.2vw, 3.4rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin-top: 0.75rem;
+}
+
+.dv-hero-sub {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  max-width: 520px;
+  margin-top: 1.25rem;
+  line-height: 1.7;
+}
+
+.dv-hero-trust-num {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.dv-hero-trust {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.dv-vline {
+  width: 1px;
+  height: 36px;
+  background: var(--border-soft);
+}
+
+.dv-hero-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dv-network-svg {
+  width: 100%;
+  max-width: 540px;
+  height: auto;
+}
+
+.dv-node-core {
+  animation: dv-core-pulse 3s ease-in-out infinite;
+}
+.dv-node-float {
+  animation: dv-float 4s ease-in-out infinite;
+}
+.dv-pulse-line {
+  stroke-dasharray: 6 8;
+  animation: dv-dash 6s linear infinite;
+}
+
+@keyframes dv-dash {
+  to {
+    stroke-dashoffset: -140;
+  }
+}
+@keyframes dv-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+@keyframes dv-core-pulse {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 0px rgba(108, 92, 231, 0.6));
+  }
+  50% {
+    filter: drop-shadow(0 0 18px rgba(108, 92, 231, 0.9));
+  }
+}
+
+/* 
+   Section shared
+    */
+
+.dv-section {
+  padding: 6rem 0;
+}
+.dv-section-alt {
+  background-color: #0e1420;
+}
+.dv-section-head {
+  max-width: 620px;
+  margin: 0 auto 3.5rem;
+}
+
+.dv-section-title {
+  font-weight: 700;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  letter-spacing: -0.02em;
+  margin-top: 0.5rem;
+}
+
+.dv-section-sub {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+
+/* 
+   Service Cards
+    */
+
+.dv-service-card {
+  background: var(--charcoal);
+  border: 1px solid var(--border-soft);
+  border-radius: 16px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.dv-service-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(108, 92, 231, 0.55);
+  box-shadow: 0 0 0 1px rgba(0, 206, 201, 0.15),
+    0 20px 40px rgba(108, 92, 231, 0.2);
+}
+
+.dv-icon-badge {
+  width: 54px;
+  height: 54px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    135deg,
+    rgba(108, 92, 231, 0.18),
+    rgba(0, 206, 201, 0.12)
+  );
+  color: var(--cyan);
+  font-size: 1.4rem;
+  margin-bottom: 1.25rem;
+}
+
+.dv-card-title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+}
+.dv-card-text {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+/* 
+   Case Studies — CSS Parallax + Scroll-Driven Reveal
+  */
+
+.dv-parallax {
+  position: relative;
+  padding: 7rem 0;
+  background-image: linear-gradient(
+      rgba(11, 15, 25, 0.85),
+      rgba(11, 15, 25, 0.85)
+    ),
+    url("image/background.jpg");
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+}
+
+/* Fallback: on devices where background-attachment:fixed misbehaves (iOS Safari), scroll normally */
+@supports (-webkit-touch-callout: none) {
+  .dv-parallax {
+    background-attachment: scroll;
+  }
+}
+
+.dv-case-card {
+  background: rgba(19, 26, 38, 0.85);
+  border: 1px solid var(--border-soft);
+  border-radius: 16px;
+  padding: 2rem;
+  height: 100%;
+  backdrop-filter: blur(6px);
+}
+
+.dv-case-tag {
+  display: inline-block;
+  background: rgba(0, 206, 201, 0.15);
+  color: var(--cyan);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.3rem 0.75rem;
+  border-radius: 20px;
+  margin-bottom: 1rem;
+}
+
+.dv-case-stat {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--cyan);
+  margin-top: 1rem;
+}
+
+.dv-case-stat span {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* Scroll-driven fade-in-up keyframes */
+@keyframes dv-fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Base: fully visible fallback for browsers without scroll-timeline support */
+.dv-reveal {
+  opacity: 1;
+  transform: none;
+}
+
+/* Modern browsers: animate on scroll using the view() timeline */
+@supports (animation-timeline: view()) {
+  .dv-reveal {
+    animation: dv-fade-in-up linear both;
+    animation-timeline: view();
+    animation-range: entry 10% cover 40%;
+  }
+}
+
+/* ==========================================================================
+   Pricing
+   ========================================================================== */
+
+.dv-price-card {
+  background: var(--charcoal);
+  border: 1px solid var(--border-soft);
+  border-radius: 18px;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.dv-price-card:hover {
+  transform: translateY(-6px);
+}
+
+.dv-price-popular {
+  border-color: var(--purple);
+  box-shadow: 0 0 0 1px rgba(108, 92, 231, 0.4),
+    0 25px 50px rgba(108, 92, 231, 0.3);
+  transform: scale(1.04);
+}
+
+.dv-price-popular:hover {
+  transform: scale(1.04) translateY(-6px);
+}
+
+.dv-popular-badge {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--gradient-brand);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.35rem 1rem;
+  border-radius: 20px;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.dv-price {
+  margin: 1.25rem 0 1.5rem;
+  display: flex;
+  align-items: baseline;
+}
+.dv-price-currency {
+  font-size: 1.2rem;
+  color: var(--text-muted);
+  margin-right: 0.15rem;
+}
+.dv-price-amount {
+  font-family: var(--font-display);
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+.dv-price-period {
+  color: var(--text-muted);
+  margin-left: 0.35rem;
+}
+
+.dv-feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.75rem;
+}
+.dv-feature-list li {
+  padding: 0.5rem 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  border-bottom: 1px solid var(--border-soft);
+}
+.dv-feature-list li:last-child {
+  border-bottom: none;
+}
+.dv-feature-list li i {
+  color: var(--cyan);
+  margin-right: 0.6rem;
+}
+
+@media (max-width: 991.98px) {
+  .dv-price-popular {
+    transform: none;
+  }
+  .dv-price-popular:hover {
+    transform: translateY(-6px);
+  }
+}
+
+/* ==========================================================================
+   Stats bar
+   ========================================================================== */
+
+.dv-stats-bar {
+  background: linear-gradient(
+    90deg,
+    rgba(108, 92, 231, 0.14),
+    rgba(0, 206, 201, 0.1)
+  );
+  border-top: 1px solid var(--border-soft);
+  border-bottom: 1px solid var(--border-soft);
+  padding: 3.5rem 0;
+}
+
+.dv-counter {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.5vw, 2.6rem);
+  font-weight: 700;
+  background: var(--gradient-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.dv-counter-label {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-top: 0.35rem;
+  margin-bottom: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* ==========================================================================
+   Contact
+   ========================================================================== */
+
+.dv-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.dv-contact-icon {
+  width: 46px;
+  height: 46px;
+  min-width: 46px;
+  border-radius: 12px;
+  background: rgba(108, 92, 231, 0.15);
+  color: var(--cyan);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+}
+
+.dv-contact-label {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  display: block;
+}
+
+.dv-social-icon {
+  width: 42px;
+  height: 42px;
+}
