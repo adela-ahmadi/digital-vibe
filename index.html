@@ -42,7 +42,7 @@
         <div class="collapse navbar-collapse" id="navContent">
           <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
             <li class="nav-item">
-              <a class="nav-link dv-nav-link" href="#home">Home</a>
+              <a class="nav-link dv-nav-link active" href="#home">Home</a>
             </li>
             <li class="nav-item">
               <a class="nav-link dv-nav-link" href="#services">Services</a>
@@ -488,7 +488,7 @@
 
     <!-- COUNTER STATS                   -->
 
-    <section class="dv-stats-bar">
+    <section id="stats" class="dv-stats-bar">
       <div class="container">
         <div class="row text-center gy-4">
           <div class="col-6 col-lg-3">
@@ -677,6 +677,44 @@
         </div>
       </div>
     </footer>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const navLinks = document.querySelectorAll(".dv-navbar .dv-nav-link");
+        const sections = document.querySelectorAll("header[id], section[id]");
+
+        function changeActiveNav() {
+          let scrollPosition =
+            window.scrollY || document.documentElement.scrollTop;
+          let currentSectionId = "";
+
+          sections.forEach((section) => {
+            const sectionTop = section.offsetTop - 90;
+            const sectionHeight = section.offsetHeight;
+
+            if (
+              scrollPosition >= sectionTop &&
+              scrollPosition < sectionTop + sectionHeight
+            ) {
+              currentSectionId = section.getAttribute("id");
+            }
+          });
+
+          if (currentSectionId) {
+            navLinks.forEach((link) => {
+              link.classList.remove("active");
+
+              if (link.getAttribute("href") === `#${currentSectionId}`) {
+                link.classList.add("active");
+              }
+            });
+          }
+        }
+
+        window.addEventListener("scroll", changeActiveNav);
+
+        changeActiveNav();
+      });
+    </script>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
   </body>
